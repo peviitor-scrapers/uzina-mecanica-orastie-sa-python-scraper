@@ -1,0 +1,15 @@
+{
+  "id": "15657042",
+  "company": "UZINA MECANICA ORASTIE SA",
+  "brand": "Uzina Mecanică Orăștie",
+  "status": "activ",
+  "location": [
+    "Orăștie"
+  ],
+  "website": [
+    "https://umo.ro/web/"
+  ],
+  "career": [],
+  "scraperFile": "https://github.com/peviitor-scrapers/uzina-mecanica-orastie-sa-python-scraper/actions/workflows/job-seeker-ro-spider.yml",
+  "lastScraped": "2026-12-02T17:52:02Z"
+}
